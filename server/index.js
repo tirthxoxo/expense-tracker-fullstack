@@ -1,6 +1,6 @@
 require('dotenv').config();
 const express=require('express'),cors=require('cors'),jwt=require('jsonwebtoken'),bcrypt=require('bcryptjs');
-const app=express();app.use(cors());app.use(express.json());app.use(express.static('../public'));
+const app=express();app.use(cors());app.use(express.json());app.use(express.static(require('path').join(__dirname,'../public')));
 const SECRET=process.env.JWT_SECRET||'dev-secret-change-me';
 // In-memory store (swap with Mongoose models for production — see README)
 const users=[],txns=[];let uid=1,tid=1;
