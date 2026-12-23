@@ -1,11 +1,11 @@
 # Expense Tracker — Full-Stack
 
 ## 🚀 Live Demo
-https://muse.ai/s/tier-1-project-demos-sxh71jo6xcxcxu2/BqsiNpBqGJFPkZk4KbYWvKBmb8wBEoME25kMYW37qk8
+https://tirthxoxo.github.io/demos/
 
 ![Expense Tracker](docs/screenshot.svg)
 
-**Live demo:** https://muse.ai/s/tier-1-project-demos-sxh71jo6xcxcxu2/BqsiNpBqGJFPkZk4KbYWvKBmb8wBEoME25kMYW37qk8
+**Live demo:** https://tirthxoxo.github.io/demos/
 
 Track income and expenses with secure login, live balance, and category breakdown.
 
