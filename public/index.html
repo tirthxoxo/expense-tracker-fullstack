@@ -1,9 +1,13 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Expense Tracker</title><style>body{font-family:system-ui;max-width:640px;margin:40px auto;padding:0 16px;background:#0f172a;color:#e2e8f0}
-input,select,button{padding:10px;margin:4px 0;width:100%;border-radius:8px;border:1px solid #334155;background:#1e293b;color:#e2e8f0}
-button{background:#38bdf8;color:#0f172a;font-weight:700;cursor:pointer}.card{background:#1e293b;padding:20px;border-radius:12px;margin:16px 0}
-li{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid #334155}.pos{color:#4ade80}.neg{color:#f87171}</style></head>
-<body><h1>💰 Expense Tracker</h1>
+<title>Expense Tracker — Neumorphism</title><style>
+*{box-sizing:border-box}body{font-family:system-ui;max-width:720px;margin:40px auto;padding:0 16px;background:#e6e9f0;color:#334155}
+.card{background:#e6e9f0;padding:24px;border-radius:28px;margin:20px 0;box-shadow:12px 12px 24px #c3c9d6,-12px -12px 24px #fff}
+input,select{padding:14px;margin:6px 0;width:100%;border-radius:16px;border:none;background:#e6e9f0;color:#334155;box-shadow:inset 6px 6px 12px #c3c9d6,inset -6px -6px 12px #fff;outline:none}
+button{padding:14px;margin:6px 0;width:100%;border-radius:16px;border:none;background:#e6e9f0;color:#047857;font-weight:800;cursor:pointer;box-shadow:8px 8px 16px #c3c9d6,-8px -8px 16px #fff}
+button:active{box-shadow:inset 6px 6px 12px #c3c9d6,inset -6px -6px 12px #fff}
+li{display:flex;justify-content:space-between;padding:12px 16px;margin:10px 0;border-radius:16px;box-shadow:6px 6px 12px #c3c9d6,-6px -6px 12px #fff;list-style:none}
+ul{padding:0}.pos{color:#059669}.neg{color:#e11d48}.badge{display:inline-block;padding:6px 14px;border-radius:999px;box-shadow:inset 4px 4px 8px #c3c9d6,inset -4px -4px 8px #fff;font-size:12px;font-weight:700;color:#047857}
+</style></head><body><span class="badge">NEUMORPHISM</span><h1>💰 Expense Tracker</h1>
 <div class="card" id="auth"><h3>Login / Register</h3><input id="email" placeholder="Email"><input id="pass" type="password" placeholder="Password">
 <button onclick="auth('/api/login')">Login</button><button onclick="auth('/api/register')">Register</button></div>
 <div class="card" id="app" style="display:none"><h2>Balance: ₹<span id="bal">0</span></h2>
@@ -13,7 +17,7 @@ li{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px so
 <script>let token=localStorage.token;
 async function auth(url){const r=await fetch(url,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:email.value,password:pass.value})});
 const d=await r.json();if(d.token){token=d.token;localStorage.token=token;show()}else alert(d.error)}
-function show(){authDiv=document.getElementById('auth');authDiv.style.display='none';document.getElementById('app').style.display='block';load()}
+function show(){document.getElementById('auth').style.display='none';document.getElementById('app').style.display='block';load()}
 async function load(){const r=await fetch('/api/transactions',{headers:{Authorization:'Bearer '+token}});const ts=await r.json();
 bal.textContent=ts.reduce((s,t)=>s+ +t.amount,0);
 list.innerHTML=ts.map(t=>`<li><span>${t.text} (${t.category})</span><span class="${t.amount>=0?'pos':'neg'}">₹${t.amount} <a href="#" onclick="del(${t.id});return false">✕</a></span></li>`).join('')}
