@@ -1,0 +1,8 @@
+
+*{box-sizing:border-box}body{font-family:system-ui;max-width:720px;margin:40px auto;padding:0 16px;background:#e6e9f0;color:#334155}
+.card{background:#e6e9f0;padding:24px;border-radius:28px;margin:20px 0;box-shadow:12px 12px 24px #c3c9d6,-12px -12px 24px #fff}
+input,select{padding:14px;margin:6px 0;width:100%;border-radius:16px;border:none;background:#e6e9f0;color:#334155;box-shadow:inset 6px 6px 12px #c3c9d6,inset -6px -6px 12px #fff;outline:none}
+button{padding:14px;margin:6px 0;width:100%;border-radius:16px;border:none;background:#e6e9f0;color:#047857;font-weight:800;cursor:pointer;box-shadow:8px 8px 16px #c3c9d6,-8px -8px 16px #fff}
+button:active{box-shadow:inset 6px 6px 12px #c3c9d6,inset -6px -6px 12px #fff}
+li{display:flex;justify-content:space-between;padding:12px 16px;margin:10px 0;border-radius:16px;box-shadow:6px 6px 12px #c3c9d6,-6px -6px 12px #fff;list-style:none}
+ul{padding:0}.pos{color:#059669}.neg{color:#e11d48}.badge{display:inline-block;padding:6px 14px;border-radius:999px;box-shadow:inset 4px 4px 8px #c3c9d6,inset -4px -4px 8px #fff;font-size:12px;font-weight:700;color:#047857}
