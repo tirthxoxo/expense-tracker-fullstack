@@ -38,3 +38,15 @@ JWT_SECRET=your-secret-here
 
 ## Author
 Tirth Darji — [github.com/tirthxoxo](https://github.com/tirthxoxo)
+
+## Languages & architecture
+- **JavaScript (Node/Express)** — JWT auth API + frontend
+- **TypeScript** — `src/types.ts` shared Transaction/Auth/Summary types
+- **SQL** — `db/schema.sql` users + transactions schema (production mapping; demo store is in-memory)
+- **Python** — `analytics/analytics.py` category/balance analytics service
+
+### Run analytics
+```bash
+cd analytics && python3 -m unittest test_analytics -v
+python3 analytics/analytics.py transactions.json
+```
