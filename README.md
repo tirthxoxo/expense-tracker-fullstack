@@ -3,10 +3,11 @@
 ## 🚀 Live Demo
 https://tirthxoxo.github.io/demos/
 
-![Expense Tracker](docs/screenshot.svg)
+![Expense Tracker](https://tirthxoxo.github.io/screenshots/expense-tracker.svg)
 
 **Live demo:** https://tirthxoxo.github.io/demos/
 
+## About
 Track income and expenses with secure login, live balance, and category breakdown.
 
 ## Stack
@@ -19,7 +20,7 @@ Node.js · Express · JWT auth · bcrypt password hashing · HTML/CSS/JavaScript
 - Category tagging (Food, Travel, College, Shopping, Other)
 - Protected API routes — users only see their own transactions
 
-## Run locally
+## How to install / run
 ```bash
 cd server
 npm install
